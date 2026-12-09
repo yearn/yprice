@@ -52,7 +52,7 @@ const VAULT_ABI = parseAbi([
 
 export class YearnDiscovery implements Discovery {
   private chainId: number
-  private kongUrl: string = 'https://kong.yearn.farm/api/gql'
+  private kongUrl: string = 'https://kong.yearn.fi/api/gql'
   private registryAddress?: string
   private v3RegistryAddresses: string[] = []
 
